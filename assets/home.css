@@ -324,6 +324,7 @@ html.reduce-motion .glitch::before,html.reduce-motion .glitch::after{display:non
 html.high-contrast .logo,html.high-contrast .footer-logo-text,html.high-contrast .hero-title .accent,html.high-contrast .neon-text,html.high-contrast .section-label::before,html.high-contrast .hero-label::before{text-shadow:none!important;}
 /* pricing */
 .pricing-intro{font-family:var(--sans);font-size:1rem;line-height:1.7;color:var(--body);max-width:44em;margin-bottom:32px;}
+.pricing-intro a{color:var(--neon);text-decoration:underline;text-underline-offset:3px;}
 .pricing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
 .price-card{background:rgba(7,7,26,.9);border:1px solid rgba(0,255,231,.1);padding:24px 20px;}
 .price-amount{font-family:var(--sans);font-size:1.9rem;font-weight:800;color:var(--neon);margin-bottom:10px;line-height:1.1;}
