@@ -13,3 +13,6 @@ npm-debug.log*
 # Secrets must never be committed
 .env
 .env.*
+
+# Search Console exports for local analysis (may contain query data)
+gsc/

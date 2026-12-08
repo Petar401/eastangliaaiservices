@@ -27,6 +27,8 @@ Source for [eastangliaaiservices.co.uk](https://eastangliaaiservices.co.uk): a m
 | `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt` | SEO / AI-crawler files |
 | `*.txt` (32-char hex names) | IndexNow ownership key files |
 | `docs/` | SEO plans and the website code review |
+| `scripts/check-blog-lists.py` | Blog post list sync check (run by CI and by Claude Code) |
+| `CLAUDE.md`, `.claude/` | Claude Code setup: house rules, hooks, `/new-blog-post` and `/search-console-review` skills, review agents |
 
 ## 🌐 Deployment
 
