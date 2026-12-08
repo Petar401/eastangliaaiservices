@@ -80,11 +80,23 @@
   </url>
   <url>
     <loc>https://eastangliaaiservices.co.uk/blog/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <!-- Blog post URLs below are hand-duplicated in /blog/index.html, /llms.txt and /llms-full.txt — update all four (CI checks this) when publishing or removing a post -->
+  <url>
+    <loc>https://eastangliaaiservices.co.uk/blog/answer-engine-optimisation-aeo-east-anglia.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://eastangliaaiservices.co.uk/blog/ai-policy-template-uk-small-business-east-anglia.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://eastangliaaiservices.co.uk/blog/ai-training-for-business-east-anglia.html</loc>
     <lastmod>2026-12-08</lastmod>

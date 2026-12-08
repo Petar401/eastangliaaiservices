@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="'Space Mono', monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07071a"/>
+      <stop offset="0.55" stop-color="#0d0d2b"/>
+      <stop offset="1" stop-color="#010108"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00ffe7" stop-opacity="0.34"/>
+      <stop offset="0.55" stop-color="#00ffe7" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#00ffe7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowP" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#bf00ff" stop-opacity="0.36"/>
+      <stop offset="0.55" stop-color="#bf00ff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#bf00ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ffe7"/>
+      <stop offset="0.5" stop-color="#e8eaf6"/>
+      <stop offset="1" stop-color="#bf00ff"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <!-- subtle grid -->
+  <g stroke="#00ffe7" stroke-opacity="0.05" stroke-width="1">
+    <line x1="0" y1="112" x2="1200" y2="112"/><line x1="0" y1="225" x2="1200" y2="225"/>
+    <line x1="0" y1="337" x2="1200" y2="337"/><line x1="0" y1="450" x2="1200" y2="450"/>
+    <line x1="0" y1="562" x2="1200" y2="562"/>
+    <line x1="150" y1="0" x2="150" y2="675"/><line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="450" y1="0" x2="450" y2="675"/><line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="750" y1="0" x2="750" y2="675"/><line x1="900" y1="0" x2="900" y2="675"/>
+    <line x1="1050" y1="0" x2="1050" y2="675"/>
+  </g>
+
+  <!-- ambient glows -->
+  <circle cx="255" cy="300" r="230" fill="url(#glowC)"/>
+  <circle cx="935" cy="290" r="240" fill="url(#glowP)"/>
+
+  <!-- ===================== LEFT: THE QUESTION (cyan) ===================== -->
+  <g filter="url(#soft)" opacity="0.5" fill="none" stroke="#00ffe7" stroke-width="4">
+    <rect x="100" y="215" width="300" height="120" rx="18"/>
+  </g>
+  <g fill="#010108" fill-opacity="0.75" stroke="#00ffe7" stroke-width="2.4" stroke-opacity="0.92">
+    <rect x="100" y="215" width="300" height="120" rx="18"/>
+    <path d="M150 335 L132 372 L190 335 Z"/>
+  </g>
+  <g fill="#00ffe7" font-size="17" font-weight="700" letter-spacing="1">
+    <text x="128" y="262">&#8220;Who&#8217;s a good</text>
+    <text x="128" y="290">electrician near</text>
+    <text x="128" y="318">Norwich?&#8221;</text>
+  </g>
+  <circle cx="352" cy="252" r="13" fill="none" stroke="#00ffe7" stroke-width="2.4"/>
+  <line x1="362" y1="262" x2="374" y2="274" stroke="#00ffe7" stroke-width="2.8" stroke-linecap="round"/>
+
+  <!-- ===================== CENTRE: FLOW ===================== -->
+  <g filter="url(#soft)" opacity="0.55">
+    <path d="M410 275 C 450 275, 470 300, 510 300" fill="none" stroke="url(#path)" stroke-width="5"/>
+  </g>
+  <path d="M410 275 C 450 275, 470 300, 510 300" fill="none" stroke="url(#path)" stroke-width="2" stroke-dasharray="7 7"/>
+  <polygon points="510,290 526,300 510,310" fill="#e8eaf6"/>
+
+  <!-- ===================== RIGHT: THE ANSWER (purple) ===================== -->
+  <g filter="url(#soft)" opacity="0.55" fill="none" stroke="#bf00ff" stroke-width="4">
+    <rect x="540" y="150" width="540" height="300" rx="18"/>
+  </g>
+  <g fill="#010108" fill-opacity="0.78" stroke="#bf00ff" stroke-width="2.4">
+    <rect x="540" y="150" width="540" height="300" rx="18"/>
+  </g>
+  <!-- spark -->
+  <g fill="#bf00ff">
+    <path d="M580 186 L588 204 L606 212 L588 220 L580 238 L572 220 L554 212 L572 204 Z"/>
+  </g>
+  <text x="624" y="218" fill="#bf00ff" font-size="15" letter-spacing="4" font-weight="700">AI ANSWER</text>
+  <g stroke="#e8eaf6" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round">
+    <line x1="570" y1="262" x2="1040" y2="262"/>
+    <line x1="570" y1="288" x2="980" y2="288"/>
+  </g>
+  <!-- cited business card -->
+  <rect x="570" y="318" width="470" height="96" rx="12" fill="#010108" stroke="#00ffe7" stroke-opacity="0.8" stroke-width="2"/>
+  <g fill="#00ffe7">
+    <polygon points="606,346 634,362 634,394 606,410 578,394 578,362" fill="none" stroke="#00ffe7" stroke-width="2.2"/>
+    <circle cx="606" cy="378" r="6"/>
+  </g>
+  <g stroke="#e8eaf6" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round">
+    <line x1="660" y1="346" x2="900" y2="346"/>
+  </g>
+  <g stroke="#e8eaf6" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round">
+    <line x1="660" y1="372" x2="850" y2="372"/>
+    <line x1="660" y1="394" x2="800" y2="394"/>
+  </g>
+  <rect x="925" y="338" width="95" height="28" rx="14" fill="none" stroke="#00ffe7" stroke-width="1.6"/>
+  <text x="972" y="357" fill="#00ffe7" font-size="13" letter-spacing="2" font-weight="700" text-anchor="middle">CITED</text>
+
+  <!-- chips -->
+  <g font-size="14" letter-spacing="2" font-weight="700" text-anchor="middle">
+    <rect x="130" y="430" width="240" height="32" rx="16" fill="#010108" stroke="#00ffe7" stroke-opacity="0.6"/>
+    <text x="250" y="452" fill="#00ffe7">REAL QUESTIONS</text>
+    <rect x="690" y="480" width="240" height="32" rx="16" fill="#010108" stroke="#bf00ff" stroke-opacity="0.6"/>
+    <text x="810" y="502" fill="#bf00ff">STRUCTURED DATA</text>
+  </g>
+
+  <!-- label -->
+  <text x="80" y="600" fill="#00ffe7" font-size="19" letter-spacing="5" font-weight="700">ANSWER ENGINE OPTIMISATION (AEO)</text>
+  <text x="80" y="632" fill="#6b7280" font-size="15" letter-spacing="3">EAST ANGLIA AI SERVICES &#183; NORWICH &#183; IPSWICH &#183; CAMBRIDGE &#183; NORFOLK &#183; SUFFOLK &#183; ESSEX</text>
+
+  <!-- corner ticks -->
+  <g stroke="#00ffe7" stroke-opacity="0.4" stroke-width="2">
+    <path d="M40 40 H80" fill="none"/><path d="M40 40 V80" fill="none"/>
+    <path d="M1160 635 H1120" fill="none"/><path d="M1160 635 V595" fill="none"/>
+  </g>
+</svg>
