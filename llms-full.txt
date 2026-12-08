@@ -56,6 +56,7 @@ Page: https://eastangliaaiservices.co.uk/ai-voice-agents.html
 - Norwich & Norfolk: https://eastangliaaiservices.co.uk/ai-consultant-norwich.html (based in Eaton, Norwich NR4; on-site across Norfolk)
 - Ipswich & Suffolk: https://eastangliaaiservices.co.uk/ai-consultant-ipswich.html (on-site in Ipswich, Felixstowe, Woodbridge, Stowmarket, Bury St Edmunds, Lowestoft)
 - Cambridge & Cambridgeshire: https://eastangliaaiservices.co.uk/ai-automation-cambridge.html (on-site in Cambridge, Ely, Huntingdon, St Neots, St Ives, Peterborough)
+- Essex: https://eastangliaaiservices.co.uk/ai-automation-essex.html (on-site in Chelmsford, Colchester, Southend-on-Sea, Basildon; visits from Norwich, no Essex office)
 - The first discovery visit is free everywhere; later visits are included in the fixed quote.
 
 ## How we work
@@ -114,6 +115,8 @@ Yes. Every programme covers which tools are approved, what information must neve
 
 ## Articles
 
+- https://eastangliaaiservices.co.uk/blog/answer-engine-optimisation-aeo-east-anglia.html
+- https://eastangliaaiservices.co.uk/blog/ai-policy-template-uk-small-business-east-anglia.html
 - https://eastangliaaiservices.co.uk/blog/ai-training-for-business-east-anglia.html
 - https://eastangliaaiservices.co.uk/blog/gpt-6-astra-vs-claude-fable-5-1-east-anglia.html
 - https://eastangliaaiservices.co.uk/blog/ai-consultant-vs-buy-rent-subscribe-east-anglia.html

@@ -44,12 +44,16 @@ jobs:
       # the page itself is fine; genuinely dead links still fail (404, 410,
       # DNS errors, timeouts). Web3Forms is a POST-only API endpoint, and
       # mckinsey.com rejects lychee's HTTP/2 client, so both are excluded.
+      # Absolute links to this site (canonical, og:url, sitemap) are remapped to
+      # the checked-out files, so pages added in a PR are checked before they go live.
       - name: Link Checker
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
             --no-progress
             --root-dir ${{ github.workspace }}
+            --index-files index.html
+            --remap '^https://eastangliaaiservices\.co\.uk/(.*)$ file://${{ github.workspace }}/$1'
             --max-retries 2
             --timeout 20
             --accept 200,201,202,203,204,206,301,302,303,307,308,403,999
