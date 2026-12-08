@@ -9,3 +9,6 @@ exclude:
   - README.md
   - SEO-INDEXNOW.md
   - vercel.json
+  - scripts/
+  - CLAUDE.md
+  - gsc/
