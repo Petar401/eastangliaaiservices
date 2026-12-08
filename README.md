@@ -9,7 +9,7 @@ Source for [eastangliaaiservices.co.uk](https://eastangliaaiservices.co.uk): a m
 - **3D Interactive Hero** — Three.js particle/neural scene, lazy-loaded on desktop only (skipped on phones, Save-Data and reduced motion)
 - **ARIA Chatbot** — rule-based assistant that runs entirely in the browser; no API key, no chat data leaves the device
 - **Free tools** — [AI Readiness Assessment](ai-readiness.html), [Business Loss Calculator](loss-calculator.html) and [AI Policy Generator](ai-policy-generator.html); reports are generated client-side and the visitor's details are emailed to us via Web3Forms
-- **Location & service pages** — Norwich, Ipswich, Cambridge, AI training, AI voice agents
+- **Location & service pages** — Norwich, Ipswich, Cambridge, Essex, AI training, AI voice agents
 - **Blog** — `blog/` (posts are listed in `sitemap.xml`, `blog/index.html`, `llms.txt` and `llms-full.txt`; CI checks they stay in sync)
 - **Accessibility** — panel for reduced motion, higher contrast and larger text; skip links; respects the OS reduced-motion setting
 - **Consent-first analytics** — the Google tag (GA4) is on every page in Google Consent Mode v2 with all storage denied, so it sets no cookies until the visitor clicks Accept (it does send cookieless pings before then); Microsoft Clarity and the Google Preferred Source button load only after Accept (`assets/consent.js`)
